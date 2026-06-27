@@ -11,7 +11,8 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "hardhat": "^3.0.6"
+    "hardhat": "^3.0.6",
+    "ethers-multicall-utils": "^2.1.4"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.4.0",
